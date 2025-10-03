@@ -39,7 +39,7 @@ import {
   MapPin,
 } from "lucide-react";
 import { useRouter } from "next/navigation";
-import { t } from "i18next";
+import { useTranslation } from "react-i18next";
 
 // UPDATED: Districts list with correct 11 Karnataka districts
 const DISTRICTS = [
@@ -186,6 +186,8 @@ export function VoterDatabasePage() {
     lastContactRange: ["", ""],
   });
   const [searchQuery, setSearchQuery] = useState("");
+
+  const { t } = useTranslation("common");
 
   // Pagination State
   const [currentPage, setCurrentPage] = useState(1);

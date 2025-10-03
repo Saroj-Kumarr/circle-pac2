@@ -1,4 +1,4 @@
-// File: /Users/sarojkumar/Desktop/circle_pac_2/app/layout.tsx
+// File: /Users/sarojkumar/Desktop/circle-pac-updated/circle-pac2/app/layout.tsx
 import * as entry from '../../../app/layout.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 
